@@ -1,6 +1,6 @@
 ![](https://komarev.com/ghpvc/?username=FourWindborne&color=8ec084&style=for-the-badge&label=☘︎)
 <p align="center">
- All made by Mikyi
+Pony Made By Mikyi │ Art / Design By Chiiwara
 <p align="center">
 <img width="100" alt="pony-town-Kenzo_happy_belated_bday-sit-blinking-6x" src="https://github.com/user-attachments/assets/54a14aab-2c97-44b0-81b7-38a2b62d6c42" />
 <img width="90" alt="pony-town-Ssix_seven-sit-blinking-6x" src="https://github.com/user-attachments/assets/6996a404-7c03-4a20-9469-2271e22bc1cc" />
@@ -12,6 +12,19 @@
 <img width="175" alt="w7DCNg4s" src="https://github.com/user-attachments/assets/392b2396-7070-4376-8f39-f8a5d690f9ce" />
 <img width="175" alt="e03f7_cp" src="https://github.com/user-attachments/assets/f1565de1-3e51-477a-8f52-8e3cade3d923" />
 <div align="center">
+                            <p align="center">
+                             VERY IMPORTANT LORE UPDATE FOR SEVEN: Seven is canonically written with NPD
+                               <p align="center">
+Before I ever researched Narcissistic Personality Disorder (NPD)  Seven already showed its traits through his backstory and personality over 6 years of his lore development. Making his NPD canon isn't about changing his lore it's about finally giving a name to the struggles he's always had.
+  <p align="center">
+In the Original AU : After Arthia died in chapter 1 Seven was left completely alone with less memories and forcing himself to take on impossible achievements like killing gods just to bring Arthia back Surviving that kind of isolation hardened him into believing "I am the only one capable enough to fix everything" For him, acting untouchable and superior started as a way to survive but he was also admitting he was scared, lonely, or powerless hurt too much.
+  <p align="center">
+In the Modern AU: Seven is an effortless genius who gets constant praise from teachers and classmates, yet he still feels starved of validation from Arthia Because he gets praised so much for his achievements while missing the time he wants with her he ends up tying his entire self worth to being the best It makes him quietly resent other kids who get praised by their parents for things he finds easy to him, it feels deeply unfair that he has to be extraordinary just for a fraction of Arthia's attention while others get loved for the bare minimum.(Gen Arthia is the breadwinner and she's constantly busy by being a judge)  Arthia genuinely tries she shows up to his tournaments and praises him whenever she can but compared to the attention Venti gets Seven's need for reassurance feels like a bottomless pit. That gap turns a simple misunderstanding into deep envy and quiet resentment, until Venti notices the signs, talks things through with Arthia, and helps Seven get into therapy
+     <p align="center">
+      Is Arthia a bad mother? No. A bad or neglectful parent wouldn't bother showing up to tournaments or offering praise when their schedule is already packed The fact that she makes time despite being a judge shows she genuinely loves Seven and wants to support him Neither of them is the "villain" they are just missing each other emotionally because of the situation. Seven's grandiosity was a response to loss not mistreatment both in original au and modern au NPD and deep insecurity don't only happen because a parent is cruel or having a bad environment sometimes they develop out of honest misunderstandings, pressure, and unmet emotional needs between people who genuinely care about each other.
+           <p align="center">
+            NPD is not a "villain diagnosis" and I ask to not use it to paint Seven as a heartless monster or rely on stigmatizing stereotypes ( Gen i don't LIKE ppl who diagnose their OC because they are a villain making the character abusive, manipulative for fun, or incapable of caring about anyone lets do our research) People with NPD are complex human beings Seven's grandiosity and envy are rooted in survival, loneliness, and fear of inadequacy, and his journey with therapy is just as much a part of him as his flaws Be respectful when discussing his lore and character and feel free to message me if you have thoughtful feedback or resources to share about this!
+        <p align="center">
 <table border="0"> 
     <tr/>
       <td align="center" align="left" width="50%">
