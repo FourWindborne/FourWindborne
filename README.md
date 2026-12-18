@@ -1,6 +1,6 @@
 ![](https://komarev.com/ghpvc/?username=FourWindborne&color=8ec084&style=for-the-badge&label=☘︎)
 <p align="center">
- <img width="700" alt="Screenshot 2026-12-12 213746" src="https://github.com/user-attachments/assets/2e480aa0-2998-4e3b-aafc-6e7938b94a0c" />
+ <img width="500" alt="Screenshot 2026-12-12 213746" src="https://github.com/user-attachments/assets/2e480aa0-2998-4e3b-aafc-6e7938b94a0c" />
  <p align="center">
 Pony Made By Mikyi │ Art / Design By Chiiwara
 <p align="center">
