@@ -19,7 +19,7 @@ Pony Made By Mikyi │ Art / Design By Chiiwara
                             <p align="center">
                              VERY IMPORTANT LORE UPDATE FOR SEVEN: Seven is canonically written with NPD
                                <p align="center">
-Before I ever researched Narcissistic Personality Disorder (NPD)  Seven already showed its traits through his backstory and personality over 6 years of his lore development making his NPD canon isn't about changing his lore it's about finally giving a name to the struggles he's always had
+Before I ever researched Narcissistic Personality Disorder (NPD)  Seven already showed its traits through his backstory and personality over 6 years of his lore development 
   <p align="center">
 In the Original AU : After Arthia died in chapter 1 Seven was left completely alone with less memories and forcing himself to take on impossible achievements like killing gods just to bring Arthia back surviving that kind of isolation hardened him into believing "I am the only one capable enough to fix everything" for him acting untouchable and superior started as a way to survive yet admitting he was scared, lonely, or powerless hurt too much
   <p align="center">
