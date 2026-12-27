@@ -15,8 +15,6 @@ Pony Made By Mikyi │ Art / Design By Chiiwara
 <img width="175" alt="WZRLWl-m" src="https://github.com/user-attachments/assets/6d9e3cc3-78b5-4885-a559-1f40f360a0bc" />
 <img width="175" alt="w7DCNg4s" src="https://github.com/user-attachments/assets/392b2396-7070-4376-8f39-f8a5d690f9ce" />
 <img width="175" alt="e03f7_cp" src="https://github.com/user-attachments/assets/f1565de1-3e51-477a-8f52-8e3cade3d923" />
-   <p align="center">
- <img width="500" alt="Screenshot 2026-12-12 213746" src="https://github.com/user-attachments/assets/2e480aa0-2998-4e3b-aafc-6e7938b94a0c" />
 <div align="center">
                     <details>
            <summary>🍨</summary>
@@ -53,7 +51,7 @@ In the Modern AU: Seven is an effortless genius who gets constant praise from te
 </div>
 <div align="center">
  <p align="center"> 
-   <img width="200" alt="lXRqq4qQ" src="https://github.com/user-attachments/assets/c92e8758-6329-4051-b3d8-74608654976e" /> 
+ <img width="500" alt="Screenshot 2026-12-12 213746" src="https://github.com/user-attachments/assets/2e480aa0-2998-4e3b-aafc-6e7938b94a0c" />
 
 
 
