@@ -2,7 +2,7 @@
 <p align="center">
  ART BY —  AMI
 <p align="center">
- <img width="600"  alt="IMG_5375" src="https://github.com/user-attachments/assets/e918cbb7-72b4-42cc-9b79-c2d2cfb5cc38" />
+ <img width="600"  alt="IMG_5375" src="https://github.com/user-attachments/assets/e918cbb7-72b4-42cc-9b79-c2d2cfb5cc38" />  
  <p align="center">
 Pony Made By Mikyi │ Art / Design By Chiiwara
 <p align="center">
