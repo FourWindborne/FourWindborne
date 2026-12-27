@@ -30,7 +30,6 @@ In the Modern AU: Seven is an effortless genius who gets constant praise from te
       Is Arthia a bad mother? No. A bad or neglectful parent wouldn't bother showing up to tournaments or offering praise when their schedule is already packed the fact that she makes time despite being a judge shows she genuinely loves Seven and wants to support him neither of them is the "villain" they are just missing each other emotionally because of the situation. Seven's grandiosity was a response to loss not mistreatment both in original au and modern au NPD and deep insecurity don't only happen because a parent is cruel or having a bad environment sometimes they develop out of honest misunderstandings, pressure, and unmet emotional needs between people who genuinely care about each other.
            <p align="center">
             NPD is not a "villain diagnosis" and I ask to NOT use it to paint Seven as a heartless monster or rely on stigmatizing stereotypes (i don't LIKE ppl who diagnose their OC because they are a villain making the character abusive, manipulative for fun, or incapable of caring about anyone lets do our research) People with NPD are complex human beings Seven's grandiosity and envy are rooted in survival, loneliness, and fear of inadequacy, and his journey with therapy is just as much a part of him as his flaws Be respectful when discussing his lore and character and feel free to message me on my ata or whisper in pt if you have thoughtful feedback or resources to share about this!
-                    </details>
         <p align="center">
 <table border="0"> 
     <tr/>
@@ -50,6 +49,7 @@ In the Modern AU: Seven is an effortless genius who gets constant praise from te
   </table>
 </div>
 <div align="center">
+  </details>
  <p align="center"> 
  <img width="500" alt="Screenshot 2026-12-12 213746" src="https://github.com/user-attachments/assets/2e480aa0-2998-4e3b-aafc-6e7938b94a0c" />
 
